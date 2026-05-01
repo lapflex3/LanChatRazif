@@ -1,0 +1,8 @@
+{
+  "name": "Remix: LAN Messenger",
+  "description": "A simple and beautiful local network chat application using Socket.io and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
